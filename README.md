@@ -38,4 +38,4 @@ On a real machine (2,569 dsh logs, 1.6 GB), one 58 MB log took 188 s and one dee
 
 ## Fix
 
-Pull request: PR_LINK
+Pull request: https://github.com/Hebilicious/omarchy-fork/pull/2 (issue: https://github.com/Hebilicious/omarchy-fork/issues/1)
